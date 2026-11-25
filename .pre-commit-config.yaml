@@ -23,7 +23,7 @@ repos:
       - id: isort
         name: isort
   - repo: https://github.com/igorshubovych/markdownlint-cli
-    rev: v0.50.0
+    rev: v0.50.1
     hooks:
       - id: markdownlint
   - repo: https://github.com/jumanjihouse/pre-commit-hooks
@@ -38,7 +38,7 @@ repos:
       language: python
       language_version: python3
       pass_filenames: false
-      additional_dependencies: ["pdoc==16.0.0", "argcomplete==3.7.2", "Jinja2==3.1.6"]
+      additional_dependencies: ["pdoc==16.0.0", "argcomplete==3.8.0", "Jinja2==3.1.6"]
       entry: pdoc --no-search --output-dir docs alpyki
   - repo: https://github.com/pre-commit/mirrors-mypy
     rev: v2.4.1
