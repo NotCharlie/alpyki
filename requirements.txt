@@ -1,2 +1,2 @@
-argcomplete==3.9.0
+argcomplete==3.9.1
 Jinja2==3.1.6
